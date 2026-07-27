@@ -1,7 +1,26 @@
-__pycache__/
-*.pyc
-.env
+# Virtual environment
 .venv/
-instance/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Databases
 *.db
+instance/
+
+# Logs
+*.log
 admin_actions.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
